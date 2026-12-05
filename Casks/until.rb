@@ -1,6 +1,6 @@
 cask "until" do
-  version "1.2.0"
-  sha256 "77a0434c73592eb0361cf4a7d263bba30258336f79109807265777facae57d99"
+  version "1.3.0"
+  sha256 "48a12b00e5a7d1661e0675be76d624b1ff095e2bd241a1fecada65c912497aec"
 
   url "https://github.com/combinatrix-ai/until/releases/download/v#{version}/Until-v#{version}.dmg"
   name "Until"
